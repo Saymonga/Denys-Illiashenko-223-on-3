@@ -1,0 +1,17 @@
+{
+  "name": "@test/npmciurse",
+  "version": "1.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/test/npm-course"
+  },
+  "dependencies": {}
+}
